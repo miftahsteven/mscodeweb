@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
+import { site } from "@/lib/site";
 import "./globals.css";
 
 const jakarta = Plus_Jakarta_Sans({
@@ -10,18 +11,43 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mscode.id"),
-  title: "MSCODE — PT Mscode Inovasi Digital | Software Engineering, System Integration & AI",
-  description:
-    "PT Mscode Inovasi Digital adalah perusahaan software engineering, system integration, dan AI integration yang telah membangun sistem untuk BNPB, DSN-MUI, perbankan, kesehatan, dan korporasi di Indonesia.",
+  metadataBase: new URL(site.url),
+  title: site.title,
+  description: site.description,
+  keywords: [...site.keywords],
+  applicationName: site.name,
+  authors: [{ name: site.founder.name, url: site.url }],
+  creator: site.legalName,
+  publisher: site.legalName,
+  category: "technology",
+  alternates: {
+    canonical: "/",
+    languages: { "id-ID": "/" },
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
-    title: "MSCODE — PT Mscode Inovasi Digital",
-    description: "Software engineering, system integration & AI integration untuk institusi di Indonesia.",
-    url: "https://mscode.id",
-    siteName: "MSCODE",
-    locale: "id_ID",
     type: "website",
-    images: ["/assets/img/favicon/favicon-512.png"],
+    url: "/",
+    siteName: site.name,
+    locale: site.locale,
+    title: site.shortTitle,
+    description: site.description,
+    // og:image comes from src/app/opengraph-image.tsx
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: site.shortTitle,
+    description: site.description,
   },
   icons: {
     icon: [
@@ -32,10 +58,15 @@ export const metadata: Metadata = {
     apple: [{ url: "/assets/img/favicon/apple-touch-icon.png", sizes: "180x180" }],
   },
   manifest: "/site.webmanifest",
+  formatDetection: { telephone: false, email: false, address: false },
+  // Add your Google Search Console token here once the property is created:
+  // verification: { google: "xxxxxxxxxxxx" },
 };
 
 export const viewport: Viewport = {
   themeColor: "#0048AC",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({

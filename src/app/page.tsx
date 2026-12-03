@@ -1,13 +1,15 @@
 /* eslint-disable @next/next/no-img-element */
 import SiteEffects from "@/components/SiteEffects";
+import StructuredData from "@/components/StructuredData";
 
 export default function Home() {
   const year = new Date().getFullYear();
   return (
     <>
+      <StructuredData />
       <header className="nav" id="top">
         <div className="wrap nav__in">
-          <a className="brand" href="#top" aria-label="MSCODE — PT Mscode Inovasi Digital"><img src="/assets/img/logo.png" alt="MSCODE" width="569" height="180" /></a>
+          <a className="brand" href="#top" aria-label="MSCODE — PT Mscode Inovasi Digital"><img src="/assets/img/logo.webp" alt="MSCODE" width={380} height={120} decoding="async" /></a>
           <nav className="nav__links" id="menu" aria-label="Navigasi utama">
             <a href="#layanan">Layanan</a>
             <a href="#portofolio">Portofolio</a>
@@ -35,9 +37,9 @@ export default function Home() {
           </div>
           <div className="hero__visual" aria-hidden="true">
             <div className="mosaic">
-              <figure className="m m--a"><img src="/assets/img/proj-2.jpg" alt="" /><figcaption>BNPB · Rambu Bencana</figcaption></figure>
-              <figure className="m m--b"><img src="/assets/img/proj-7.jpg" alt="" /><figcaption>DSN-MUI · Amanah</figcaption></figure>
-              <figure className="m m--c"><img src="/assets/img/proj-5.jpg" alt="" /><figcaption>NaraPeople · HCIS</figcaption></figure>
+              <figure className="m m--a"><img src="/assets/img/proj-2.webp" alt="" width={1200} height={559} fetchPriority="high" /><figcaption>BNPB · Rambu Bencana</figcaption></figure>
+              <figure className="m m--b"><img src="/assets/img/proj-7.webp" alt="" width={1200} height={559} decoding="async" /><figcaption>DSN-MUI · Amanah</figcaption></figure>
+              <figure className="m m--c"><img src="/assets/img/proj-5.webp" alt="" width={1200} height={559} decoding="async" /><figcaption>NaraPeople · HCIS</figcaption></figure>
             </div>
           </div>
         </div>
@@ -60,8 +62,8 @@ export default function Home() {
         </div>
         <div className="logos">
           <div className="logos__track">
-            <ul><li><img src="/assets/img/clients/bnpb.png" alt="BNPB" /></li><li><img src="/assets/img/clients/dsn-mui.png" alt="Dewan Syariah Nasional MUI" /></li><li><img src="/assets/img/clients/kemenkes.png" alt="Kementerian Kesehatan" /></li><li><img src="/assets/img/clients/kemenag.png" alt="Kementerian Agama RI" /></li><li><img src="/assets/img/clients/kemendagri.png" alt="Kementerian Dalam Negeri" /></li><li><img src="/assets/img/clients/indosat.png" alt="Indosat Ooredoo Hutchison" /></li><li><img src="/assets/img/clients/zis-indosat.png" alt="ZIS Indosat" /></li><li><img src="/assets/img/clients/limanara.png" alt="Limanara" /></li><li><img src="/assets/img/clients/arana.png" alt="Arana" /></li><li><img src="/assets/img/clients/pesantren-cendekia-amanah.png" alt="Pesantren Cendekia Amanah" /></li><li><img src="/assets/img/clients/portal-lazia.png" alt="Portal Lazia" /></li><li><img src="/assets/img/clients/mcnid.png" alt="MCNiD — Muslim Content Network Indonesia" /></li><li><img src="/assets/img/clients/recommedia.png" alt="Recommedia" /></li><li><img src="/assets/img/clients/kitasehat.png" alt="Kita Sehat" /></li><li><img src="/assets/img/clients/mytimses.png" alt="MyTimses" /></li></ul>
-            <ul aria-hidden="true"><li><img src="/assets/img/clients/bnpb.png" alt="" /></li><li><img src="/assets/img/clients/dsn-mui.png" alt="" /></li><li><img src="/assets/img/clients/kemenkes.png" alt="" /></li><li><img src="/assets/img/clients/kemenag.png" alt="" /></li><li><img src="/assets/img/clients/kemendagri.png" alt="" /></li><li><img src="/assets/img/clients/indosat.png" alt="" /></li><li><img src="/assets/img/clients/zis-indosat.png" alt="" /></li><li><img src="/assets/img/clients/limanara.png" alt="" /></li><li><img src="/assets/img/clients/arana.png" alt="" /></li><li><img src="/assets/img/clients/pesantren-cendekia-amanah.png" alt="" /></li><li><img src="/assets/img/clients/portal-lazia.png" alt="" /></li><li><img src="/assets/img/clients/mcnid.png" alt="" /></li><li><img src="/assets/img/clients/recommedia.png" alt="" /></li><li><img src="/assets/img/clients/kitasehat.png" alt="" /></li><li><img src="/assets/img/clients/mytimses.png" alt="" /></li></ul>
+            <ul><li><img src="/assets/img/clients/bnpb.webp" alt="BNPB" width={101} height={128} decoding="async" /></li><li><img src="/assets/img/clients/dsn-mui.webp" alt="Dewan Syariah Nasional MUI" width={128} height={128} decoding="async" /></li><li><img src="/assets/img/clients/kemenkes.webp" alt="Kementerian Kesehatan" width={171} height={128} decoding="async" /></li><li><img src="/assets/img/clients/kemenag.webp" alt="Kementerian Agama RI" width={519} height={128} decoding="async" /></li><li><img src="/assets/img/clients/kemendagri.webp" alt="Kementerian Dalam Negeri" width={102} height={128} decoding="async" /></li><li><img src="/assets/img/clients/indosat.webp" alt="Indosat Ooredoo Hutchison" width={368} height={128} decoding="async" /></li><li><img src="/assets/img/clients/zis-indosat.webp" alt="ZIS Indosat" width={128} height={128} decoding="async" /></li><li><img src="/assets/img/clients/limanara.webp" alt="Limanara" width={552} height={128} decoding="async" /></li><li><img src="/assets/img/clients/arana.webp" alt="Arana" width={607} height={128} decoding="async" /></li><li><img src="/assets/img/clients/pesantren-cendekia-amanah.webp" alt="Pesantren Cendekia Amanah" width={236} height={128} decoding="async" /></li><li><img src="/assets/img/clients/portal-lazia.webp" alt="Portal Lazia" width={306} height={128} decoding="async" /></li><li><img src="/assets/img/clients/mcnid.webp" alt="MCNiD — Muslim Content Network Indonesia" width={136} height={128} decoding="async" /></li><li><img src="/assets/img/clients/recommedia.webp" alt="Recommedia" width={642} height={128} decoding="async" /></li><li><img src="/assets/img/clients/kitasehat.webp" alt="Kita Sehat" width={641} height={128} decoding="async" /></li><li><img src="/assets/img/clients/mytimses.webp" alt="MyTimses" width={161} height={128} decoding="async" /></li></ul>
+            <ul aria-hidden="true"><li><img src="/assets/img/clients/bnpb.webp" alt="" width={101} height={128} decoding="async" /></li><li><img src="/assets/img/clients/dsn-mui.webp" alt="" width={128} height={128} decoding="async" /></li><li><img src="/assets/img/clients/kemenkes.webp" alt="" width={171} height={128} decoding="async" /></li><li><img src="/assets/img/clients/kemenag.webp" alt="" width={519} height={128} decoding="async" /></li><li><img src="/assets/img/clients/kemendagri.webp" alt="" width={102} height={128} decoding="async" /></li><li><img src="/assets/img/clients/indosat.webp" alt="" width={368} height={128} decoding="async" /></li><li><img src="/assets/img/clients/zis-indosat.webp" alt="" width={128} height={128} decoding="async" /></li><li><img src="/assets/img/clients/limanara.webp" alt="" width={552} height={128} decoding="async" /></li><li><img src="/assets/img/clients/arana.webp" alt="" width={607} height={128} decoding="async" /></li><li><img src="/assets/img/clients/pesantren-cendekia-amanah.webp" alt="" width={236} height={128} decoding="async" /></li><li><img src="/assets/img/clients/portal-lazia.webp" alt="" width={306} height={128} decoding="async" /></li><li><img src="/assets/img/clients/mcnid.webp" alt="" width={136} height={128} decoding="async" /></li><li><img src="/assets/img/clients/recommedia.webp" alt="" width={642} height={128} decoding="async" /></li><li><img src="/assets/img/clients/kitasehat.webp" alt="" width={641} height={128} decoding="async" /></li><li><img src="/assets/img/clients/mytimses.webp" alt="" width={161} height={128} decoding="async" /></li></ul>
           </div>
         </div>
       </section>
@@ -151,7 +153,7 @@ export default function Home() {
           </div>
 
           <article className="case">
-            <div className="case__media"><img src="/assets/img/proj-2.jpg" alt="Peta interaktif sistem Rambu Bencana BNPB" loading="lazy" /></div>
+            <div className="case__media"><img src="/assets/img/proj-2.webp" alt="Peta interaktif sistem Rambu Bencana BNPB" loading="lazy" width={1200} height={559} /></div>
             <div className="case__body">
               <p className="case__tag">Pemerintahan · Kebencanaan</p>
               <h3>Rambu Bencana — BNPB</h3>
@@ -165,7 +167,7 @@ export default function Home() {
           </article>
 
           <article className="case case--rev">
-            <div className="case__media"><img src="/assets/img/proj-7.jpg" alt="Dasbor sistem persuratan Amanah DSN-MUI" loading="lazy" /></div>
+            <div className="case__media"><img src="/assets/img/proj-7.webp" alt="Dasbor sistem persuratan Amanah DSN-MUI" loading="lazy" width={1200} height={559} /></div>
             <div className="case__body">
               <p className="case__tag">Lembaga Keagamaan · Persuratan Digital</p>
               <h3>Amanah — DSN-MUI</h3>
@@ -179,7 +181,7 @@ export default function Home() {
           </article>
 
           <article className="case">
-            <div className="case__media"><img src="/assets/img/proj-5.jpg" alt="Modul absensi NaraPeople HCIS" loading="lazy" /></div>
+            <div className="case__media"><img src="/assets/img/proj-5.webp" alt="Modul absensi NaraPeople HCIS" loading="lazy" width={1200} height={559} /></div>
             <div className="case__body">
               <p className="case__tag">Korporasi · Human Capital</p>
               <h3>NaraPeople — HRIS / HCIS</h3>
@@ -193,7 +195,7 @@ export default function Home() {
           </article>
 
           <article className="case case--rev">
-            <div className="case__media"><img src="/assets/img/proj-6.jpg" alt="Dasbor Tim Kerja 2029" loading="lazy" /></div>
+            <div className="case__media"><img src="/assets/img/proj-6.webp" alt="Dasbor Tim Kerja 2029" loading="lazy" width={1200} height={559} /></div>
             <div className="case__body">
               <p className="case__tag">Publik · AI &amp; WhatsApp</p>
               <h3>Tim Kerja 2029</h3>
@@ -208,19 +210,19 @@ export default function Home() {
 
           <div className="works">
             <article className="work">
-              <div className="work__media"><img src="/assets/img/proj-8.jpg" alt="Aplikasi NaraPeople Mobile" loading="lazy" /></div>
+              <div className="work__media"><img src="/assets/img/proj-8.webp" alt="Aplikasi NaraPeople Mobile" loading="lazy" width={1200} height={559} /></div>
               <p className="case__tag">Mobile · 2025–2026</p>
               <h3>NaraPeople Mobile</h3>
               <p>Aplikasi karyawan Android: check-in/out, aktivitas harian, cuti/izin, leaderboard poin, KPI, dan reels internal.</p>
             </article>
             <article className="work">
-              <div className="work__media"><img src="/assets/img/proj-3.jpg" alt="Portal Jajanara" loading="lazy" /></div>
+              <div className="work__media"><img src="/assets/img/proj-3.webp" alt="Portal Jajanara" loading="lazy" width={1200} height={559} /></div>
               <p className="case__tag">Produk MSCODE · 2026</p>
               <h3>Jajanara</h3>
               <p>Portal UMKM kuliner dengan pencarian bahasa alami berbasis lokasi — “buka sekarang”, “dekat sini”.</p>
             </article>
             <article className="work">
-              <div className="work__media"><img src="/assets/img/proj-4.jpg" alt="Portal Kita Sehat" loading="lazy" /></div>
+              <div className="work__media"><img src="/assets/img/proj-4.webp" alt="Portal Kita Sehat" loading="lazy" width={1200} height={559} /></div>
               <p className="case__tag">Portal Edukasi · 2026</p>
               <h3>Kita Sehat</h3>
               <p>Portal informasi kesehatan keluarga dengan artikel berkategori, slider unggulan, dan ruang iklan.</p>
@@ -256,7 +258,7 @@ export default function Home() {
           <div className="founder__grid">
             <div className="founder__side">
               <figure className="founder__photo">
-                <img src="/assets/img/ceo.jpg" alt="Miftah Steven, Founder &amp; CEO MSCODE" width="900" height="1600" loading="lazy" />
+                <img src="/assets/img/ceo.webp" alt="Miftah Steven, Founder &amp; CEO MSCODE" loading="lazy" width={720} height={1280} />
               </figure>
               <div className="founder__card">
                 <strong>Miftah Steven</strong>
@@ -318,7 +320,7 @@ export default function Home() {
         <div className="wrap">
           <div className="footer__top">
             <div className="footer__brand">
-              <img src="/assets/img/logo-white.png" alt="MSCODE" width="569" height="180" loading="lazy" />
+              <img src="/assets/img/logo-white.webp" alt="MSCODE" loading="lazy" width={380} height={120} />
               <p>PT Mscode Inovasi Digital — software engineering, system integration, dan AI integration.</p>
             </div>
             <div><h4>Perusahaan</h4><a href="#layanan">Layanan</a><a href="#portofolio">Portofolio</a><a href="#pengalaman">Pengalaman</a><a href="#founder">Founder</a></div>
