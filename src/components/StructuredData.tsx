@@ -16,6 +16,7 @@ const services = ["Software Engineering", "System Integration", "AI Integration"
 export default function StructuredData() {
   const orgId = `${site.url}/#organization`;
   const founderId = `${site.url}/#founder`;
+  const cooId = `${site.url}/#coo`;
 
   const graph = {
     "@context": "https://schema.org",
@@ -39,7 +40,8 @@ export default function StructuredData() {
           addressCountry: site.country,
         },
         areaServed: { "@type": "Country", name: "Indonesia" },
-        founder: { "@id": founderId },
+        founder: [{ "@id": founderId }, { "@id": cooId }],
+        employee: [{ "@id": founderId }, { "@id": cooId }],
         knowsAbout: [
           "Software Engineering",
           "System Integration",
@@ -76,6 +78,18 @@ export default function StructuredData() {
         alumniOf: { "@type": "CollegeOrUniversity", name: "Universitas Pembangunan Nasional Veteran Jakarta" },
         hasCredential: { "@type": "EducationalOccupationalCredential", name: "Certified Scrum Master (ScrumAlliance)" },
         url: `${site.url}/#founder`,
+      },
+      {
+        "@type": "Person",
+        "@id": cooId,
+        name: "Yoga Rifai Hamzah",
+        jobTitle: "Co-Founder & Chief Operating Officer",
+        description:
+          "Digital strategist dan praktisi teknologi informasi dengan pengalaman lebih dari 20 tahun mengawal transformasi digital lintas sektor.",
+        worksFor: { "@id": orgId },
+        hasCredential: { "@type": "EducationalOccupationalCredential", name: "Magister Corporate Communication" },
+        knowsAbout: ["Digital Strategy", "Corporate Communication", "Digital Transformation", "ERP", "HRIS", "Media Monitoring"],
+        url: `${site.url}/#coo`,
       },
       {
         "@type": "WebSite",
