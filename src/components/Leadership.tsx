@@ -5,9 +5,9 @@ import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 
 type LeaderId = "ceo" | "coo";
 
-const leaders: { id: LeaderId; name: string; role: string; short: string; initials: string; photo?: string }[] = [
-  { id: "ceo", name: "Miftah Steven", role: "Founder & Chief Executive Officer", short: "Founder & CEO", initials: "MS", photo: "/assets/img/ceo.webp" },
-  { id: "coo", name: "Yoga Rifai Hamzah", role: "Co-Founder & Chief Operating Officer", short: "Co-Founder & COO", initials: "YR" },
+const leaders: { id: LeaderId; name: string; role: string; short: string; initials: string; photo?: string; w?: number; h?: number }[] = [
+  { id: "ceo", name: "Miftah Steven", role: "Founder & Chief Executive Officer", short: "Founder & CEO", initials: "MS", photo: "/assets/img/ceo.webp", w: 720, h: 1280 },
+  { id: "coo", name: "Yoga Rifai Hamzah", role: "Co-Founder & Chief Operating Officer", short: "Co-Founder & COO", initials: "YR", photo: "/assets/img/coo.webp", w: 720, h: 828 },
 ];
 
 const cooProducts = [
@@ -24,9 +24,9 @@ const cooClients = ["Pertamina", "Astra", "Brantas Abipraya", "Kemendagri", "Kem
 function Avatar({ leader, size }: { leader: (typeof leaders)[number]; size: "sm" | "lg" }) {
   if (leader.photo) {
     return size === "sm" ? (
-      <img className="ldr-tab__img" src={leader.photo} alt="" width={720} height={1280} />
+      <img className="ldr-tab__img" src={leader.photo} alt="" width={leader.w} height={leader.h} />
     ) : (
-      <img src={leader.photo} alt={`${leader.name}, ${leader.short} MSCODE`} loading="lazy" width={720} height={1280} />
+      <img src={leader.photo} alt={`${leader.name}, ${leader.short} MSCODE`} loading="lazy" width={leader.w} height={leader.h} />
     );
   }
   return (

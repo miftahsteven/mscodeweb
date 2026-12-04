@@ -83,6 +83,7 @@ export default function StructuredData() {
         "@type": "Person",
         "@id": cooId,
         name: "Yoga Rifai Hamzah",
+        image: `${site.url}/assets/img/coo.webp`,
         jobTitle: "Co-Founder & Chief Operating Officer",
         description:
           "Digital strategist dan praktisi teknologi informasi dengan pengalaman lebih dari 20 tahun mengawal transformasi digital lintas sektor.",
