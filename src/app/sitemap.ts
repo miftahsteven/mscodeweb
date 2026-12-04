@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
       images: [
         `${site.url}${site.founder.image}`,
+        `${site.url}/assets/img/coo.webp`,
         ...PROJECT_IMAGES.map((p) => `${site.url}/assets/img/${p}.webp`),
       ],
     },

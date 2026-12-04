@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import SiteEffects from "@/components/SiteEffects";
 import StructuredData from "@/components/StructuredData";
+import Leadership from "@/components/Leadership";
 
 export default function Home() {
   const year = new Date().getFullYear();
@@ -14,7 +15,7 @@ export default function Home() {
             <a href="#layanan">Layanan</a>
             <a href="#portofolio">Portofolio</a>
             <a href="#pengalaman">Pengalaman</a>
-            <a href="#founder">Founder</a>
+            <a href="#founder">Kepemimpinan</a>
             <a className="btn btn--primary btn--sm" href="#kontak">Hubungi Kami</a>
           </nav>
           <button className="nav__toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
@@ -252,42 +253,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ============ FOUNDER ============ */}
-      <section className="section section--tint founder" id="founder">
-        <div className="wrap">
-          <div className="founder__grid">
-            <div className="founder__side">
-              <figure className="founder__photo">
-                <img src="/assets/img/ceo.webp" alt="Miftah Steven, Founder &amp; CEO MSCODE" loading="lazy" width={720} height={1280} />
-              </figure>
-              <div className="founder__card">
-                <strong>Miftah Steven</strong>
-                <span>Founder &amp; Chief Executive Officer</span>
-                <ul>
-                  <li>Certified Scrum Master — ScrumAlliance</li>
-                  <li>S.Kom. Teknik Informatika, UPN Veteran Jakarta</li>
-                </ul>
-              </div>
-            </div>
-
-            <div className="founder__main">
-              <p className="kicker">Tentang Founder MSCODE</p>
-              <h2>Miftah Steven</h2>
-              <p className="founder__lead">Lebih dari dua dekade membangun perangkat lunak — dari sistem informasi kementerian, produk digital operator telekomunikasi nasional, hingga platform institusi dan AI.</p>
-              <p>Miftah Steven memulai karier sebagai pengembang web pada 2009. Selama delapan tahun di Indosat Ooredoo Hutchison, ia berkembang dari full-stack developer menjadi AVP Solution Architect dan Digital Learning Solution Manager, berkontribusi pada MyIM3, Dompetku, IMKas, Portal Sales, dan situs Indosat, serta memimpin tim lintas fungsi bersama unit arsitektur, keamanan, dan bisnis.</p>
-              <p>Ia merancang platform e-learning korporat Indosat yang diadopsi hampir seluruh karyawan dan menjadi aplikasi e-learning internal paling sukses dalam sejarah perusahaan. Melalui MSCODE, ia kini memimpin pengembangan sistem untuk institusi seperti BNPB dan DSN-MUI, sambil tetap terlibat langsung dalam arsitektur dan pengembangan.</p>
-
-              <h3 className="career__title">Perjalanan karier</h3>
-              <ol className="career">
-                <li><time>Kini</time><div><b>Founder &amp; CEO, PT Mscode Inovasi Digital</b><span>Software engineering, system integration, AI integration</span></div></li>
-                <li><time>2022 – kini</time><div><b>Senior Full-Stack Developer — Arana, Limanara, SDE</b><span>HADIR, MyArana, NaraPeople, Nara+, Fidusiaku, e-procurement PELNI</span></div></li>
-                <li><time>2014 – 2022</time><div><b>AVP Solution Architect — Indosat Ooredoo Hutchison</b><span>MyIM3, Dompetku, IMKas, Portal Sales, e-learning korporat</span></div></li>
-                <li><time>2009 – 2014</time><div><b>Senior Web Developer — berbagai perusahaan</b><span>SMSBunda (Kemenkes), manajemen pensiun Pertamina, Nonton.com</span></div></li>
-              </ol>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* ============ LEADERSHIP ============ */}
+      <Leadership />
 
       {/* ============ CONTACT ============ */}
       <section className="contact" id="kontak">
@@ -323,7 +290,7 @@ export default function Home() {
               <img src="/assets/img/logo-white.webp" alt="MSCODE" loading="lazy" width={380} height={120} />
               <p>PT Mscode Inovasi Digital — software engineering, system integration, dan AI integration.</p>
             </div>
-            <div><h4>Perusahaan</h4><a href="#layanan">Layanan</a><a href="#portofolio">Portofolio</a><a href="#pengalaman">Pengalaman</a><a href="#founder">Founder</a></div>
+            <div><h4>Perusahaan</h4><a href="#layanan">Layanan</a><a href="#portofolio">Portofolio</a><a href="#pengalaman">Pengalaman</a><a href="#founder">Kepemimpinan</a></div>
             <div><h4>Layanan</h4><span>Software Engineering</span><span>System Integration</span><span>AI Integration</span><span>Digital Transformation</span></div>
             <div><h4>Kontak</h4><a href="mailto:miftahsteven@gmail.com">miftahsteven@gmail.com</a><a href="https://wa.me/628558833244">+62 855-8833-244</a><span>Cibinong, Kab. Bogor</span></div>
           </div>
