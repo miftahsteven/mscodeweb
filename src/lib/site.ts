@@ -13,6 +13,8 @@ export const site = {
   locality: "Cibinong",
   region: "Jawa Barat",
   country: "ID",
+  /** Google Analytics 4 measurement ID (Google tag). */
+  gaId: "G-WZHFV5Q420",
   founder: {
     name: "Miftah Steven",
     jobTitle: "Founder & Chief Executive Officer",

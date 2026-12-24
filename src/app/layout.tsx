@@ -76,6 +76,16 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id" className={jakarta.variable}>
+      <head>
+        {/* Google tag (gtag.js) — Google Analytics 4 */}
+        <script async src={`https://www.googletagmanager.com/gtag/js?id=${site.gaId}`} />
+        <script
+          id="google-tag"
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${site.gaId}');`,
+          }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
